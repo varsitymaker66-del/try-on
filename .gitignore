@@ -1,0 +1,148 @@
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+coverage/
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Platform specific gitignores
+# iOS/macOS
+ios/.symlinks/
+ios/.generated.xcconfig
+ios/Flutter/Flutter.podspec
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.xcframework
+ios/Flutter/cpp_client_glue/
+ios/Flutter/ephemeral/
+ios/Flutter/Generated.xcconfig
+ios/Podfile.lock
+ios/Flutter/flutter_export_environment.sh
+ios/Runner/GeneratedPluginRegistrant.*
+ios/Runner.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings
+
+# Android/Linux/Windows
+android/local.properties
+android/.gradle/
+android/captures/
+android/gradle-wrapper.jar
+android/gradlew
+android/gradlew.bat
+android/key.properties
+android/app/debug
+android/app/profile
+android/app/release
+android/.gradle/
+android/app/upload-keystore.jks
+android/app/google-services.json
+
+# Web
+web/google_service_worker.js
+web/manifest.json
+
+# Firebase
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+lib/firebase_options.dart
+
+# Environment files
+.env
+.env.prod
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-workspace
+*.sublime-project
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Dependencies
+pubspec.lock
+
+# Generated
+generated_plugin_registrant.dart
+GeneratedPluginRegistrant.java
+GeneratedPluginRegistrant.swift
+
+# Signing files
+*.jks
+*.keystore
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Temporary files
+*.tmp
+*.temp
+.~lock.*
+
+# Test coverage
+lcov.info
+coverage_html/
+
+# Build artifacts
+*.apk
+*.app
+*.ipa
+*.aab
+*.exe
+*.zip
+
+# IDE Generated
+.classpath
+.c9/
+*.launch
+.loadpath
+.project
+.pydevproject
+.settings/
+*.sublime-workspace
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# Translations
+*.mo
+*.pot
+
+# Pyre type checker
+.pyre/
+
+# Custom
+.DS_Store
+**/*.orig
+local_database
+*.iml
+production.jks
